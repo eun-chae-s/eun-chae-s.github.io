@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#141415">
+  <title>Flash, Please. — Ronglab 002</title>
+  <link rel="stylesheet" href="./booth.css">
+  <script type="module" src="./booth.js"></script>
+</head>
+<body>
+<header class="top"><a href="/work">← WORK</a><span>RONGLAB / 002</span><a href="/">HOME ↗</a></header>
+<main>
+<section class="hero"><span class="tag">WINTER EDITION · 01</span><h1>Flash, Please<span>.</span></h1><p>한 컷마다 포즈 큐가 뜨는 포토부스.</p></section>
+<noscript>포토부스를 사용하려면 JavaScript를 켜 주세요.</noscript>
+<div class="layout">
+<section aria-labelledby="songs-title" class="side">
+<h2 id="songs-title">01 / 곡과 포즈</h2>
+<div id="presets" class="presets" role="group" aria-label="곡 선택"></div>
+<details id="custom">
+<summary>내 포즈로 만들기</summary>
+<label>제목 <input id="custom-title" maxlength="70" value="My Photo Booth"></label>
+<label>포즈 문구 (한 줄씩 4–8개) <textarea id="custom-lines" rows="5" maxlength="500" placeholder="손을 모아 겨울 인사&#10;하늘 보기&#10;볼에 손가락 콕&#10;작게 손 흔들기"></textarea></label>
+<button id="custom-use" type="button">내 포즈 사용</button>
+</details>
+<p class="note">카메라와 사진은 이 탭 안에서만 처리해요. 마이크나 노래는 녹음하지 않아요.</p>
+<ol id="pose-list" class="pose-list"></ol>
+<details id="lyrics-editor" class="lyrics-editor">
+<summary>릴스 가사 보기·수정</summary>
+<a id="lyric-source" href="#" rel="noopener noreferrer" target="_blank" hidden>곡의 가사 출처 ↗</a>
+<p id="lyric-guide" class="note"></p>
+<label for="lyric-paste">가사 또는 직접 쓴 자막</label>
+<textarea id="lyric-paste" rows="5" maxlength="1500" placeholder="한 컷에 한 줄씩 붙여넣기"></textarea>
+<button id="lyric-apply" type="button">릴스 자막 적용</button>
+<p id="lyric-status" class="note" role="status" aria-live="polite"></p>
+</details>
+</section>
+<section aria-labelledby="camera-title" class="capture">
+<h2 id="camera-title">02 / 촬영</h2>
+<div class="stage" id="stage">
+<video id="camera" muted playsinline autoplay hidden aria-label="거울 모드 카메라 미리보기"></video>
+<div class="stage-copy"><span id="cue-index">READY WHEN YOU ARE</span><strong id="cue">한 컷 찍어볼까?</strong><div id="pose"></div></div>
+<div id="flash" class="flash" aria-hidden="true"></div>
+</div>
+<p class="note framing-guide">얼굴은 화면 폭의 3분의 1 정도. 손이 얼굴 옆과 머리 위까지 들어오게 한 발 뒤로 서 보세요.</p>
+<p id="status" role="status" aria-live="polite">곡을 고른 뒤 카메라를 켜거나 사진을 넣어 주세요.</p>
+<div class="actions"><button id="open-camera">카메라 켜기</button><button id="start" class="primary" disabled>촬영 시작</button><button id="stop" hidden>중단</button>
+<label class="button upload" id="upload-label">사진 넣기<input type="file" id="upload" accept="image/*" multiple></label></div>
+<label class="check"><input id="sound" type="checkbox"> 셔터 소리 켜기</label>
+</section>
+</div>
+<section id="result" class="results" aria-labelledby="result-title" hidden>
+<h2 id="result-title">03 / 현상소</h2>
+<div class="results-layout">
+<div class="paper"><canvas id="strip" aria-label="포토 스트립 미리보기"></canvas></div>
+<div>
+<fieldset><legend>사진</legend><label><input type="radio" name="filter" value="mono" checked> 흑백</label><label><input type="radio" name="filter" value="color"> 컬러</label><label><input type="radio" name="filter" value="vintage"> 빈티지</label></fieldset>
+<fieldset><legend>프레임</legend><label><input type="radio" name="frame" value="white" checked> 화이트</label><label><input type="radio" name="frame" value="black"> 블랙</label></fieldset>
+<div id="shots" class="shots"></div>
+<details class="captions"><summary>내보낼 한 줄 바꾸기</summary>
+<p class="note">문구 변경은 릴스에만 적용돼요. 사용 권한 있는 가사나 직접 쓴 문구를 넣어 주세요.</p>
+<div id="caption-inputs"></div></details>
+<div class="actions">
+<button id="save-strip">스트립 PNG</button><button id="share">스트립 공유</button><button id="save-reel" class="primary">무음 릴스 MP4 만들기</button><button id="save-clean" aria-describedby="clean-note">촬영 구간 MP4</button>
+</div>
+
+<p id="clean-note" class="note">촬영 구간 MP4는 가사나 인화 효과 없이, 카메라로 찍은 구간만 저장해요.</p>
+<p id="output-status" role="status" aria-live="polite"></p>
+<p id="align" class="note"></p>
+</div>
+</div>
+</section>
+<section id="reel-job" class="reel-job" aria-label="릴스 작업" hidden>
+<p id="reel-status" role="status" aria-live="polite"></p>
+<progress id="reel-progress" max="100" value="0" aria-label="내보내기 진행률"></progress>
+<div class="actions"><div id="reel-result" hidden><a id="reel-link" class="button" download>MP4 저장</a><button id="share-reel">MP4 공유</button></div><button id="reel-close">닫기</button></div>
+</section>
+</main>
+<footer>FLASH, PLEASE. / RONGLAB 002 <a href="/">포트폴리오로 돌아가기 ↗</a></footer>
+</body></html>

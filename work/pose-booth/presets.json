@@ -1,0 +1,225 @@
+[
+  {
+    "id": "santa-tell-me",
+    "title": "Santa Tell Me",
+    "artist": "Ariana Grande",
+    "audioFile": null,
+    "highlightStart": 10.82,
+    "highlightEnd": 31.13,
+    "lyricsSource": "https://www.youtube.com/watch?v=qlWp9B7hr3A",
+    "lines": [
+      {
+        "time": 0,
+        "captureTime": 2.78,
+        "lyric": "산타, 있어?",
+        "poseGuide": "손을 이마에 대고 양옆을 살핀 다음 렌즈에 시선 고정.",
+        "en": {
+          "lyric": "Where’s Santa?",
+          "poseGuide": "Shade your eyes, glance both ways, then lock eyes with the lens."
+        }
+      },
+      {
+        "time": 4.11,
+        "captureTime": 5.89,
+        "lyric": "설렘 잠깐 스톱",
+        "poseGuide": "설렌 표정이 나오려는 순간, 손바닥을 펴서 스스로 멈추기.",
+        "en": {
+          "lyric": "Hold on",
+          "poseGuide": "Let a smile nearly slip, then stop yourself with an open palm."
+        }
+      },
+      {
+        "time": 6.76,
+        "captureTime": 9.02,
+        "lyric": "내년까지 기다려?",
+        "poseGuide": "손목시계를 보는 척하다가 눈썹만 올려 렌즈 쳐다보기.",
+        "en": {
+          "lyric": "Still here next year?",
+          "poseGuide": "Check an imaginary watch, then raise an eyebrow at the lens."
+        }
+      },
+      {
+        "time": 10.05,
+        "captureTime": 12.8,
+        "lyric": "그래서, 진짜야?",
+        "poseGuide": "한 손을 귀에 대고 반 발 기울인 뒤 고개를 갸웃.",
+        "en": {
+          "lyric": "Really, though?",
+          "poseGuide": "Cup an ear, lean in a little and tilt your head."
+        }
+      },
+      {
+        "time": 14.03,
+        "captureTime": 19.5,
+        "lyric": "하트 줄까 말까",
+        "poseGuide": "처음엔 손하트를 내밀고, 후반엔 가슴 쪽으로 쏙 거두면서 피식 웃기.",
+        "en": {
+          "lyric": "A heart, or maybe not",
+          "poseGuide": "Offer a hand heart, then pull it back to your chest and smirk."
+        }
+      }
+    ]
+  },
+  {
+    "id": "first-snow",
+    "title": "첫 눈",
+    "artist": "EXO",
+    "audioFile": null,
+    "highlightStart": 45.25,
+    "highlightEnd": 72,
+    "lines": [
+      {
+        "time": 0,
+        "captureTime": 2,
+        "lyric": "눈 밑에 톡",
+        "poseGuide": "눈 밑을 손가락으로 가리켜.",
+        "en": {
+          "lyric": "A tiny tear",
+          "poseGuide": "Point just below one eye."
+        }
+      },
+      {
+        "time": 3.2,
+        "captureTime": 5.5,
+        "lyric": "말문이 막혀",
+        "poseGuide": "놀란 얼굴로 입을 가려봐.",
+        "en": {
+          "lyric": "Speechless",
+          "poseGuide": "Cover your mouth in surprise."
+        }
+      },
+      {
+        "time": 6.1,
+        "captureTime": 10,
+        "lyric": "겨울 인사",
+        "poseGuide": "손을 들어 렌즈에 작게 인사.",
+        "en": {
+          "lyric": "A winter hello",
+          "poseGuide": "Give the camera a small wave."
+        }
+      },
+      {
+        "time": 12,
+        "captureTime": 14,
+        "lyric": "눈송이",
+        "poseGuide": "손끝으로 눈이 내려오는 모양.",
+        "en": {
+          "lyric": "Snowflakes",
+          "poseGuide": "Flutter your fingers down."
+        }
+      },
+      {
+        "time": 14.9,
+        "captureTime": 16.8,
+        "lyric": "포근하게",
+        "poseGuide": "손바닥을 가슴 위에 포개.",
+        "en": {
+          "lyric": "Something warm",
+          "poseGuide": "Fold your hands over your chest."
+        }
+      },
+      {
+        "time": 17.7,
+        "captureTime": 24.4,
+        "lyric": "서툰 마음",
+        "poseGuide": "두 손을 모으고 고개를 살짝 숙여.",
+        "en": {
+          "lyric": "A shy apology",
+          "poseGuide": "Bring your hands together and dip your head."
+        }
+      }
+    ],
+    "lyricsSource": "https://music.bugs.co.kr/track/3306856"
+  },
+  {
+    "id": "let-it-snow",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "audioFile": null,
+    "highlightStart": 7.3,
+    "highlightEnd": 35.9,
+    "lines": [
+      {
+        "time": 0,
+        "captureTime": 2.2,
+        "lyric": "추워!",
+        "poseGuide": "어깨를 움츠리고 두 팔 문지르기.",
+        "en": {
+          "lyric": "So cold!",
+          "poseGuide": "Hunch your shoulders and rub your arms."
+        }
+      },
+      {
+        "time": 3.5,
+        "captureTime": 5.6,
+        "lyric": "따뜻한 난롯가",
+        "poseGuide": "난로 앞처럼 두 손을 펼쳐봐.",
+        "en": {
+          "lyric": "By the fire",
+          "poseGuide": "Hold your palms up to an imaginary fire."
+        }
+      },
+      {
+        "time": 6.8,
+        "captureTime": 9.2,
+        "lyric": "느긋한 저녁",
+        "poseGuide": "한 손으로 턱 괴기.",
+        "en": {
+          "lyric": "Staying in",
+          "poseGuide": "Rest your chin in one hand."
+        }
+      },
+      {
+        "time": 10.5,
+        "captureTime": 13,
+        "lyric": "눈 한 줌",
+        "poseGuide": "손바닥을 펴고 위를 봐.",
+        "en": {
+          "lyric": "Catch a snowflake",
+          "poseGuide": "Look up with an open palm."
+        }
+      },
+      {
+        "time": 13.9,
+        "captureTime": 16.5,
+        "lyric": "계속 내리네",
+        "poseGuide": "눈 크게 뜨고 고개 살짝 들어봐.",
+        "en": {
+          "lyric": "Still snowing",
+          "poseGuide": "Widen your eyes and look up."
+        }
+      },
+      {
+        "time": 17.7,
+        "captureTime": 20.3,
+        "lyric": "팝콘 타임",
+        "poseGuide": "팝콘 한 알 집어 먹는 척.",
+        "en": {
+          "lyric": "Popcorn time",
+          "poseGuide": "Mime picking up a piece of popcorn."
+        }
+      },
+      {
+        "time": 21.6,
+        "captureTime": 24,
+        "lyric": "불을 낮춰",
+        "poseGuide": "손가락으로 스위치를 끄는 포즈.",
+        "en": {
+          "lyric": "Lights down",
+          "poseGuide": "Flick an imaginary light switch."
+        }
+      },
+      {
+        "time": 24.7,
+        "captureTime": 27.2,
+        "lyric": "눈꽃 엔딩",
+        "poseGuide": "두 손을 위에서 아래로 펼쳐.",
+        "en": {
+          "lyric": "Snowy finish",
+          "poseGuide": "Let two handfuls of snow fall."
+        }
+      }
+    ],
+    "lyricsSource": "https://www.youtube.com/watch?v=UD9_OupWfAc"
+  }
+]
