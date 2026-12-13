@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="870" viewBox="0 0 1320 870">
+  <defs>
+    <radialGradient id="matte" cx=".45" cy=".37" r=".76"><stop stop-color="#663b4d"/><stop offset=".6" stop-color="#342633"/><stop offset="1" stop-color="#241c26"/></radialGradient>
+    <linearGradient id="print" x2="1" y2="1"><stop stop-color="#fff0e4"/><stop offset="1" stop-color="#edd6ca"/></linearGradient>
+    <linearGradient id="frame" x2="0" y2="1"><stop stop-color="#4c4149"/><stop offset="1" stop-color="#251e28"/></linearGradient>
+    <pattern id="flecks" width="223" height="179" patternUnits="userSpaceOnUse"><circle cx="19" cy="41" r="1.4" fill="#f9d7c9" opacity=".44"/><circle cx="157" cy="55" r="2.2" fill="#f9d7c9" opacity=".32"/><circle cx="112" cy="140" r="1.1" fill="#f9d7c9" opacity=".55"/><circle cx="209" cy="116" r="1.8" fill="#f9d7c9" opacity=".25"/></pattern>
+    <filter id="shadow" x="-.55" y="-.22" width="2.1" height="1.5"><feDropShadow dx="2" dy="23" stdDeviation="24" flood-color="#130f19" flood-opacity=".72"/></filter>
+    <path id="spark" d="M0-22Q3-3 14 0Q3 3 0 22Q-3 3-14 0Q-3-3 0-22Z"/>
+    <path id="heart" d="M0 24C-8 16-37 1-29-17C-23-31-8-29 0-17C8-29 23-31 29-17C37 1 8 16 0 24Z"/>
+  </defs>
+  <path fill="url(#matte)" d="M0 0h1320v870H0z"/>
+  <path fill="url(#flecks)" d="M0 0h1320v870H0z"/>
+  <g fill="none" stroke="#ddaaad" opacity=".36" transform="rotate(8 670 435)"><rect x="494" y="169" width="329" height="534" rx="13"/><rect x="504" y="179" width="309" height="514" rx="9"/></g>
+  <g transform="rotate(-9 655 435)" filter="url(#shadow)">
+    <rect x="534" y="97" width="242" height="676" rx="6" fill="url(#print)"/>
+    <g fill="url(#frame)"><rect x="552" y="117" width="206" height="138" rx="2"/><rect x="552" y="267" width="206" height="138" rx="2"/><rect x="552" y="417" width="206" height="138" rx="2"/><rect x="552" y="567" width="206" height="138" rx="2"/></g>
+    <g fill="#f2d6ce">
+      <use href="#spark" transform="translate(656 186) scale(1.55)"/><use href="#spark" transform="translate(687 152) scale(.5)" opacity=".74"/><use href="#spark" transform="translate(622 214) scale(.55)" opacity=".74"/>
+      <use href="#heart" transform="translate(655 340) scale(.82)"/>
+      <circle cx="655" cy="487" r="30" fill="none" stroke="#f2d6ce" stroke-width="3.5"/><path d="M642 492c7 11 18 11 25 0" fill="none" stroke="#f2d6ce" stroke-width="3.7" stroke-linecap="round"/><circle cx="643" cy="480" r="2.8"/><circle cx="667" cy="480" r="2.8"/>
+      <g fill="none" stroke="#f2d6ce" stroke-width="3.1" stroke-linecap="round"><path d="M655 609v56m-25-42 50 28m0-28-50 28"/><path d="m649 615 6 6 6-6m-12 46 6-6 6 6m-29-32 8 1-1-8m34 27-7-1 1 8m-34-7 7-1-1 8m33-27-7 1 1-8"/></g>
+    </g>
+    <g stroke="#a66a74" stroke-width="1" opacity=".85"><path d="M557 731h59m-59 8h38m-38 8h47"/></g><circle cx="740" cy="737" r="10" fill="none" stroke="#a66a74"/>
+  </g>
+  <g fill="#f9d4ae"><use href="#spark" transform="translate(439 257) scale(1.1)"/><use href="#spark" transform="translate(885 505) scale(.8)" opacity=".86"/><use href="#spark" transform="translate(903 291) scale(.42)" opacity=".72"/><use href="#spark" transform="translate(407 596) scale(.62)" opacity=".58"/></g>
+  <path d="M100 96h31m-31 0v31m1120-31h-31m31 0v31M100 774v-31m0 31h31m1089 0v-31m0 31h-31" fill="none" stroke="#ddaaad" opacity=".38"/>
+</svg>
